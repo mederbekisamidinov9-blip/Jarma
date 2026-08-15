@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARMA — Жаштар үчүн заманбап кийим</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f7f7f5;color:#111}
+a{text-decoration:none;color:inherit} button{font:inherit;cursor:pointer}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(247,247,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid #ddd}
+.nav{max-width:1200px;margin:auto;height:76px;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:30px;font-weight:900;letter-spacing:5px}
+.nav-links{display:flex;gap:32px;list-style:none;font-size:14px;font-weight:600}
+.nav-links a:hover{opacity:.55}.menu-btn{display:none;border:0;background:none;font-size:25px}
+.hero{min-height:100vh;padding:150px 24px 80px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.15)),url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85") center/cover;color:white}
+.hero-content{max-width:1200px;width:100%;margin:auto}.hero-small{text-transform:uppercase;letter-spacing:4px;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(55px,9vw,120px);line-height:.9;letter-spacing:-5px;margin-bottom:30px}
+.hero p{max-width:480px;font-size:18px;line-height:1.6;margin-bottom:35px}
+.hero-btn{display:inline-block;background:white;color:#111;padding:17px 30px;border-radius:50px;font-weight:700;transition:.25s}.hero-btn:hover{transform:translateY(-3px)}
+section{padding:100px 24px}.container{max-width:1200px;margin:auto}
+.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}
+.section-title{font-size:clamp(35px,5vw,60px);letter-spacing:-2px}
+.section-description{max-width:350px;line-height:1.6;color:#666}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.product{background:white;border-radius:18px;overflow:hidden;transition:.3s}.product:hover{transform:translateY(-7px);box-shadow:0 15px 40px rgba(0,0,0,.08)}
+.product-image{height:420px;overflow:hidden;background:#eee}.product-image img{width:100%;height:100%;object-fit:cover;transition:.5s}.product:hover img{transform:scale(1.05)}
+.product-info{padding:22px}.product-name{font-size:19px;font-weight:700;margin-bottom:9px}.product-price{color:#666;margin-bottom:18px}
+.order-btn{width:100%;padding:13px;border:0;border-radius:30px;background:#111;color:white;font-weight:700}.order-btn:hover{background:#333}
+.about{background:#111;color:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-image{height:600px;border-radius:20px;overflow:hidden}.about-image img{width:100%;height:100%;object-fit:cover}
+.about h2{font-size:clamp(40px,6vw,70px);line-height:.95;margin-bottom:30px}.about p{color:#aaa;line-height:1.8;font-size:17px}
+.contact{text-align:center}.contact h2{font-size:clamp(40px,7vw,80px);margin-bottom:20px;letter-spacing:-3px}.contact p{color:#666;margin-bottom:35px}
+.contact-buttons{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}.contact-btn{padding:16px 30px;border-radius:50px;font-weight:700;border:1px solid #111}.contact-btn:hover{background:#111;color:white}
+footer{background:#111;color:white;padding:35px 24px}.footer-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center}footer p{color:#888;font-size:13px}
+@media(max-width:800px){
+.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#f7f7f5;padding:25px;flex-direction:column;gap:20px}.nav-links.active{display:flex}.menu-btn{display:block}
+.products{grid-template-columns:1fr}.product-image{height:430px}.about-grid{grid-template-columns:1fr;gap:40px}.about-image{height:450px}.section-top{display:block}.section-description{margin-top:20px}.footer-inner{flex-direction:column;gap:15px}
+}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a href="#" class="logo">JARMA</a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Башкы бет</a></li><li><a href="#collection">Коллекция</a></li><li><a href="#about">Биз жөнүндө</a></li><li><a href="#contact">Байланыш</a></li>
+</ul>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+</nav></header>
+
+<main>
+<section class="hero" id="home"><div class="hero-content">
+<div class="hero-small">JARMA / NEW COLLECTION</div>
+<h1>WEAR<br>YOUR<br>STYLE.</h1>
+<p>Жаштар үчүн заманбап кийимдер. Өз стилиңди тап. Өзүңдү көрсөт.</p>
+<a href="#collection" class="hero-btn">Коллекцияны көрүү →</a>
+</div></section>
+
+<section id="collection"><div class="container">
+<div class="section-top"><div><div class="hero-small">JARMA COLLECTION</div><h2 class="section-title">Жаңы коллекция</h2></div>
+<p class="section-description">Күнүмдүк жашоого ылайыктуу, ыңгайлуу жана заманбап кийимдер.</p></div>
+<div class="products">
+<article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85" alt="JARMA Hoodie"></div><div class="product-info"><div class="product-name">JARMA Hoodie</div><div class="product-price">2 990 сом</div><button class="order-btn" onclick="orderProduct('JARMA Hoodie')">Заказ берүү</button></div></article>
+<article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="JARMA T-Shirt"></div><div class="product-info"><div class="product-name">JARMA Basic T-Shirt</div><div class="product-price">1 490 сом</div><button class="order-btn" onclick="orderProduct('JARMA Basic T-Shirt')">Заказ берүү</button></div></article>
+<article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1551489186-cf8726f514f8?auto=format&fit=crop&w=900&q=85" alt="JARMA Jacket"></div><div class="product-info"><div class="product-name">JARMA Jacket</div><div class="product-price">4 990 сом</div><button class="order-btn" onclick="orderProduct('JARMA Jacket')">Заказ берүү</button></div></article>
+</div></div></section>
+
+<section class="about" id="about"><div class="container"><div class="about-grid">
+<div class="about-image"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=85" alt="JARMA style"></div>
+<div><div class="hero-small">ABOUT JARMA</div><h2>СТИЛЬ<br>БУЛ — СЕН.</h2><p>JARMA — жаштар үчүн түзүлгөн заманбап кийим бренди. Биз жөнөкөй дизайнды, сапатты жана өзгөчө стилди бириктиребиз.</p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="container">
+<div class="hero-small">ORDER / CONTACT</div><h2>КЕЛ, БИЗ МЕНЕН БАЙЛАНЫШ.</h2>
+<p>Каалаган кийимиңди тандап, WhatsApp же Telegram аркылуу заказ бер.</p>
+<div class="contact-buttons">
+<a class="contact-btn" href="https://wa.me/996700000000" target="_blank">WhatsApp →</a>
+<a class="contact-btn" href="https://t.me/jarma_store" target="_blank">Telegram →</a>
+</div></div></section>
+</main>
+
+<footer><div class="footer-inner"><strong>JARMA</strong><p>© 2026 JARMA. All rights reserved.</p></div></footer>
+
+<script>
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("active")}
+function orderProduct(productName){
+  const phone="996700000000";
+  const message=`Салам! JARMA сайтынан заказ бергим келет.%0A%0AТовар: ${productName}`;
+  window.open(`https://wa.me/${phone}?text=${message}`,"_blank");
+}
+</script>
+</body>
+</html>

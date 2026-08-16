@@ -1,1 +1,5 @@
-DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/zaman_shamy
+fastapi
+uvicorn[standard]
+psycopg[binary]
+python-dotenv
+pydantic

@@ -15,6 +15,9 @@ class Application(BaseModel):
     birth_date:date|None=None
     parent_info:str|None=None
     course:str
+@app.get("/")
+def root(): return {"status":"ok","project":"Заман Шамы","message":"API is running"}
+
 @app.get("/api/health")
 def health(): return {"status":"ok","project":"Заман Шамы"}
 @app.post("/api/applications")

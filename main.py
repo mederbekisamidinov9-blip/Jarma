@@ -3,7 +3,7 @@ from datetime import date
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-import psycopg
+import psycopg2 as psycopg
 from dotenv import load_dotenv
 load_dotenv()
 DATABASE_URL=os.getenv("DATABASE_URL","postgresql://postgres:postgres@localhost:5432/zaman_shamy")
